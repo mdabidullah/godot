@@ -53,6 +53,7 @@ public:
 
 private:
 	friend class Main;
+	friend class MainAccel;
 
 	uint64_t frames_drawn = 0;
 	uint32_t _frame_delay = 0;

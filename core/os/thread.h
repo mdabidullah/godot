@@ -108,6 +108,7 @@ public:
 
 private:
 	friend class Main;
+	friend class MainAccel;
 
 	static PlatformFunctions platform_functions;
 
@@ -184,6 +185,7 @@ public:
 
 private:
 	friend class Main;
+	friend class MainAccel;
 
 	static PlatformFunctions platform_functions;
 

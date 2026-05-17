@@ -104,6 +104,7 @@ public:
 
 protected:
 	friend class Main;
+	friend class MainAccel;
 	// Needed by tests to setup command-line args.
 	friend int test_main(int argc, char *argv[]);
 
